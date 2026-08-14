@@ -1,0 +1,281 @@
+index html
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rakesh Cyber Cafe & Stationary - Digital Seva Kendra</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #003366, #0059b3);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 5px solid #ff9900;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+            color: #ffcc00;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        header p {
+            font-size: 1.2rem;
+        }
+        .tagline {
+            background-color: #ff9900;
+            color: #000;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+        .section-title {
+            text-align: center;
+            margin: 30px 0 20px;
+            color: #003366;
+            font-size: 2rem;
+            border-bottom: 2px solid #003366;
+            padding-bottom: 5px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            border-top: 4px solid #0059b3;
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card h3 {
+            color: #003366;
+            margin-bottom: 12px;
+            font-size: 1.3rem;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 8px;
+        }
+        .card ul {
+            list-style-type: none;
+        }
+        .card ul li {
+            padding: 6px 0;
+            position: relative;
+            padding-left: 20px;
+            color: #555;
+        }
+        .card ul li::before {
+            content: "✔";
+            position: absolute;
+            left: 0;
+            color: #28a745;
+        }
+        .contact-box {
+            background: #003366;
+            color: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin-top: 40px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+        }
+        .contact-info h3 {
+            color: #ffcc00;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        .contact-info p {
+            margin: 8px 0;
+            font-size: 1.1rem;
+        }
+        footer {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Rakesh Cyber Cafe & Stationary</h1>
+        <p>एक ही जगह, सभी डिजिटल सेवाएं और स्टेशनरी सामग्री उपलब्ध</p>
+    </header>
+
+    <div class="tagline">
+        ★ सही सेवा ★ सही समय ★ सही दाम | CSC ID: 441275360016
+    </div>
+
+    <div class="container">
+        <h2 class="section-title">--- हमारी प्रमुख CSC सेवाएं ---</h2>
+        
+        <div class="grid">
+            <!-- Aadhaar Card Service -->
+            <div class="card">
+                <h3>आधार कार्ड सेवा</h3>
+                <ul>
+                    <li>नया आधार पंजीकरण</li>
+                    <li>आधार अपडेट</li>
+                    <li>आधार प्रिंट</li>
+                </ul>
+            </div>
+
+            <!-- PAN Card Service -->
+            <div class="card">
+                <h3>पैन कार्ड सेवा</h3>
+                <ul>
+                    <li>नया पैन कार्ड</li>
+                    <li>पैन सुधार</li>
+                    <li>पैन प्रिंट</li>
+                </ul>
+            </div>
+
+            <!-- Voter ID Service -->
+            <div class="card">
+                <h3>वोटर ID सेवा</h3>
+                <ul>
+                    <li>नया वोटर ID</li>
+                    <li>नाम जोड़ें/सुधार</li>
+                    <li>वोटर ID प्रिंट</li>
+                </ul>
+            </div>
+
+            <!-- Driving License -->
+            <div class="card">
+                <h3>ड्राइविंग लाइसेंस</h3>
+                <ul>
+                    <li>नया लाइसेंस</li>
+                    <li>लाइसेंस नवीनीकरण</li>
+                    <li>डुप्लीकेट लाइसेंस</li>
+                </ul>
+            </div>
+
+            <!-- Insurance Service -->
+            <div class="card">
+                <h3>इंश्योरेंस सेवा</h3>
+                <ul>
+                    <li>जीवन बीमा</li>
+                    <li>वाहन बीमा</li>
+                    <li>स्वास्थ्य बीमा</li>
+                </ul>
+            </div>
+
+            <!-- Banking Service -->
+            <div class="card">
+                <h3>बैंकिंग सेवा</h3>
+                <ul>
+                    <li>पैसा जमा & निकासी</li>
+                    <li>बैलेन्स चेक</li>
+                    <li>मिनी स्टेटमेंट</li>
+                </ul>
+            </div>
+
+            <!-- AEPS Service -->
+            <div class="card">
+                <h3>AEPS सेवा</h3>
+                <ul>
+                    <li>आधार से पैसा निकालें</li>
+                    <li>बैलेन्स चेक</li>
+                    <li>फंड ट्रांसफर</li>
+                </ul>
+            </div>
+
+            <!-- Bill Payment -->
+            <div class="card">
+                <h3>बिल भुगतान</h3>
+                <ul>
+                    <li>बिजली, पानी व गैस बिल</li>
+                    <li>मोबाइल रिचार्ज</li>
+                </ul>
+            </div>
+
+            <!-- Railway & Flight -->
+            <div class="card">
+                <h3>रेलवे & हवाई टिकट</h3>
+                <ul>
+                    <li>रेलवे टिकट बुकिंग & कैंसिलेशन</li>
+                    <li>PNR स्टेटस</li>
+                    <li>घरेलू/अंतर्राष्ट्रीय फ्लाइट टिकट</li>
+                </ul>
+            </div>
+
+            <!-- Scholarship -->
+            <div class="card">
+                <h3>स्कॉलरशिप सेवा</h3>
+                <ul>
+                    <li>छात्रवृत्ति फॉर्म</li>
+                    <li>आवेदन प्रक्रिया</li>
+                    <li>स्थिति जांच</li>
+                </ul>
+            </div>
+
+            <!-- Other Services -->
+            <div class="card">
+                <h3>अन्य सेवाएं</h3>
+                <ul>
+                    <li>DTH & FASTag रिचार्ज</li>
+                    <li>मोबाइल रिचार्ज</li>
+                    <li>कंप्यूटर काम</li>
+                </ul>
+            </div>
+
+            <!-- Stationary -->
+            <div class="card">
+                <h3>स्टेशनरी सामग्री</h3>
+                <ul>
+                    <li>पैन, कॉपी, रजिस्टर, फाइल</li>
+                    <li>आर्विल्स, स्कूल बैग</li>
+                    <li>प्रिंटर पेपर, लिफाफा, स्टेप/इंक</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="contact-box">
+            <div class="contact-info">
+                <h3>पता (Address)</h3>
+                <p>सकतपुर, नियर कैनरा बैंक,</p>
+                <p>तारडीह, पिन कोड - 847407</p>
+            </div>
+            <div class="contact-info">
+                <h3>संपर्क सूत्र</h3>
+                <p>📞 मोबाइल: 8340393217</p>
+                <p>📧 ईमेल: rakeshcyber1cafe@gmail.com</p>
+                <p>💼 CSC ID: 441275360016</p>
+                <p>🧾 GST No: 10EVWPK8296P1ZE</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Rakesh Cyber Cafe & Stationary. All Rights Reserved. | ग्राहक संतुष्टि हमारी प्राथमिकता</p>
+    </footer>
+
+</body>
+</html>
